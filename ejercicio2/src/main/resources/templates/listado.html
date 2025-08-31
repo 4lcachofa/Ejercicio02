@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(~{::section})}">
+
+<section>
+    <div class="d-flex align-items-center justify-content-between mb-3">
+        <h1 class="h3 mb-0">Listado de pacientes</h1>
+    </div>
+
+    <div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table th:border="1" class="table align-middle table-hover">
+                    <thead>
+                    <tr>
+                        <th style="width:90px;">ID</th>
+                        <th>Nombre</th>
+                        <th>Diagnóstico</th>
+                        <th style="width:220px;" class="text-center">Acciones</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td class="text-center">1</td><td>Juan Pérez</td><td>Hipertensión</td>
+                        <td class="text-center"></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">2</td><td>María López</td><td>Diabetes tipo 2</td>
+                        <td class="text-center"></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+</html>

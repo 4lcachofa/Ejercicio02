@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${pageTitle}">Index</title>
+
+
+    <link th:href="@{/webjars/bootstrap/5.3.3/css/bootstrap.min.css}" rel="stylesheet">
+</head>
+<body>
+
+<div th:fragment="layout(content)">
+    <nav class="navbar navbar-expand-lg bg-primary navbar-dark">
+        <div class="container">
+            <a th:href="@{/}">Index</a>
+            <div class="navbar-nav ms-auto">
+                <br><a th:href="@{/listado}">Listado Pacientes</a>
+                <br><a th:href="@{/agregar}">Agregar Paciente</a>
+                <br><a th:href="@{/actualizar}">Actualizar Paciente</a>
+                <br><a th:href="@{/eliminar}">Eliminar Paciente</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <div th:insert="${content}"></div>
+    </main>
+</div>
+
+<script th:src="@{/webjars/bootstrap/5.3.3/js/bootstrap.bundle.min.js}"></script>
+</body>
+</html>

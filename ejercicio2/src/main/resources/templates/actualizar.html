@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es" th:replace="~{layout :: layout(~{::section})}">
+<head>
+    <meta charset="UTF-8">
+    <title>Actualizar Pacientes</title>
+</head>
+<section>
+    <div class="d-flex align-items-center justify-content-between mb-3">
+        <h1 class="h3 mb-0">Actualizar de paciente</h1>
+    </div>
+
+    <div>
+        <p>Nombre:</p>
+        <div>
+            <input type="text" placeholder="Nombre del Paciente">
+        </div>
+        <p>Diagnostico:</p>
+        <div>
+            <input type="text" placeholder="Diagnostico del Paciente">
+        </div>
+        <div>
+            <button>Actualizar</button>
+            <button>Cancelar</button>
+        </div>
+    </div>
+</section>
+</html>
